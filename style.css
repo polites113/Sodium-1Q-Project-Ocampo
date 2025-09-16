@@ -1,0 +1,182 @@
+body {
+    background-color: #fde2c7;
+}
+
+.style body {
+    background-image: url(https://i.pinimg.com/736x/7f/ca/3b/7fca3b3b0dc7a244cdb69c27ea60ad29.jpg)
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    background-color: plum;
+    padding: 10px;
+    justify-content: start;
+}
+
+
+
+
+.header img {
+    width: 105px;
+    height: 65px;
+
+}
+
+
+
+.navbar {
+    display: flex;
+    gap: 10px;
+}
+
+
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.content h1 {
+    margin-left: 100px;
+}
+
+.content p {
+    justify-content: center;
+    font-size: medium;
+}
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.image-row img {
+    width: 105px;
+    height: 200px;
+}
+
+.content h4 {
+    text-align: center;
+}
+
+.centerimage {
+    margin-left: auto;
+}
+
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+}
+
+.buttons img {
+    width: 30px;
+    height: 30px;
+}
+
+.logo {
+    width: 100%;
+}
+
+.justimages {
+    display: flex;
+}
+
+/*this is for content.html*/
+
+.header2 {
+    background-color: plum;
+    padding: 10px;
+}
+
+body {
+    background-image: url(https://i.pinimg.com/736x/7f/ca/3b/7fca3b3b0dc7a244cdb69c27ea60ad29.jpg);
+}
+
+.navbar {
+    gap: 10px;
+}
+
+.content-row1 {
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+
+}
+
+.content-row img {
+    max-width: 250px;
+    height: auto;
+}
+
+.content-row h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+.content-row2 {
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.header3 {
+    background-color: plum;
+    padding: 10px;
+}
+
+.content-row3 {
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+
+.content-row4 img {
+    width: 180px;
+    height: 195px;
+}
+
+.content-row4 {
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+
+
+/*this is for about.html*/
+body {
+    background-image: url(https://i.pinimg.com/736x/7f/ca/3b/7fca3b3b0dc7a244cdb69c27ea60ad29.jpg);
+}
+
+.navbar3 {
+    gap: 10px;
+    display: flex;
+}
+
+.aboutme h1 {
+    margin-left: 40px;
+}
+
+.info-1 {
+    display: flex;
+    padding: 5px;
+    gap: 15px;
+}
+
+.header4 {
+    background-color: plum;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.about-row2 img {
+    padding: 10px;
+    margin-left: 95px;
+}
